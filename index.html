@@ -1,199 +1,112 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-  <!-- Set character encoding and viewport settings for responsive design -->
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- Favicon icon for the website tab -->
-  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
-
-  <!-- Page Title and Description for SEO -->
-  <title>Home | Nikhil Kumar Shah</title>
-  <meta name="description"
-    content="Portfolio of Nikhil Kumar Shah, a Data Science student at IIT Madras. Showcasing skills, projects, and certifications.">
-  <meta name="google-site-verification" content="0ZH5Xkn23Nk0Yg-xojVY3A_9XDuCmEhWrZyZZbFqN-U" />
-  
-  <!-- Open Graph meta tags for social sharing -->
-  <meta property="og:title" content="Nikhil Kumar Shah Portfolio" />
-  <meta property="og:description" content="Aspiring developer and IITM Data Science student." />
-  <meta property="og:image" content="https://yourdomain.com/assets/Nikhil_Kumar_Shah_Photo.jpg" />
-  <meta property="og:url" content="https://yourdomain.com/" />
-  <meta property="og:type" content="website" />
-
-  <!-- Stylesheets and Fonts -->
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600;700&display=swap"
-    rel="stylesheet">
-</head>
-
-<body>
-  <!-- Decorative background elements for visual appeal -->
-  <div class="background-decor">
-    <div class="bg-gradient-sphere top-left"></div>
-    <div class="bg-gradient-sphere bottom-right"></div>
-    <div class="bg-grid-overlay"></div>
-  </div>
-
-  <!-- Popup greeting users on page load -->
-  <div class="popup" id="welcomePopup">
-    <div class="popup-card">
-      <div class="popup-header">
-        <!-- Simulated window control circles for design -->
-        <div class="popup-circles">
-          <span class="circle red"></span>
-          <span class="circle yellow"></span>
-          <span class="circle green"></span>
-        </div>
-        <h1>NIKHIL'S PORTFOLIO</h1>
-      </div>
-      <div class="popup-body">
-        <p>&gt; HELLO I'M</p>
-        <strong>NIKHIL KUMAR SHAH</strong>
-        <p>&gt; DATA SCIENCE STUDENT @ IITM</p>
-        <button id="exploreBtn">Explore</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Main content wrapper -->
-  <div id="mainContent" class="main-content-wrapper">
-    <!-- Navigation bar with branding and links -->
-    <nav class="navbar">
-      <div class="navbar-brand">
-        <h1><a href="index.html">NIKHIL'S PORTFOLIO</a></h1>
-      </div>
-
-      <!-- Hamburger menu for mobile navigation -->
-      <button class="navbar-toggle" aria-label="Toggle navigation">
-        <i class="fas fa-bars"></i>
-      </button>
-
-      <!-- Collapsible navigation menu with site sections -->
-      <div class="navbar-menu">
-        <ul class="navbar-links">
-          <li><a href="index.html" class="active nav-link">Welcome</a></li>
-          <li><a href="about.html" class="nav-link">About</a></li>
-          <li><a href="education.html" class="nav-link">Education</a></li>
-          <li><a href="projects.html" class="nav-link">Projects</a></li>
-          <li><a href="skills.html" class="nav-link">Skills</a></li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
-        </ul>
-        <!-- Social media icons -->
-        <div class="navbar-social">
-          <a href="https://github.com/Nikhil-Kumar-Shah" target="_blank" aria-label="GitHub">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/nikhilkumarshah/" target="_blank" aria-label="LinkedIn">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-        </div>
-      </div>
-    </nav>
-
-    <!-- Hero section with dynamic greetings and profile image -->
-    <header class="hero creative-hero">
-      <div class="hero-left">
-        <!-- Span text for JavaScript-driven typing animation -->
-        <p id="type-greeting"></p>
-        <h1 id="type-heading"></h1>
-        <p id="type-tagline"></p>
-        <!-- Call-to-action buttons -->
-        <div class="hero-buttons">
-          <a href="contact.html" class="btn">CONTACT ME</a>
-          <a href="https://github.com/Nikhil-Kumar-Shah" target="_blank" class="icon-square"><i
-              class="fab fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/nikhilkumarshah/" target="_blank" class="icon-square"><i
-              class="fab fa-linkedin-in"></i></a>
-        </div>
-      </div>
-      <div class="hero-right">
-        <!-- Container for profile image -->
-        <div class="hero-image-container">
-          <img src="assets/Nikhil_Kumar_Shah_Photo.jpg" alt="Nikhil Kumar Shah" class="hero-image" />
-        </div>
-      </div>
-    </header>
-
-    <!-- Main summary cards with quick information on each site section -->
-    <main class="home-summary">
-      <!-- About Me Overview -->
-      <section class="summary-card about-card glass-card card-hover-effect">
-        <i class="fas fa-user icon"></i>
-        <h2>About Me</h2>
-        <p>I’m Nikhil Kumar Shah, a Data Science student at IIT Madras with a passion for coding, analytics, and
-          learning. Currently building my skills through projects and coursework in AI, ML, and web technologies.</p>
-        <a href="about.html" class="btn-link">Read More</a>
-      </section>
-
-      <!-- Education Summary -->
-      <section class="summary-card education-card glass-card card-hover-effect">
-        <i class="fas fa-graduation-cap icon"></i>
-        <h2>Education</h2>
-        <p>Pursuing a BS in Data Science & Applications at IIT Madras, learning statistics, programming, machine
-          learning, and data-driven problem solving.
-        </p>
-        <a href="education.html" class="btn-link">See Education</a>
-      </section>
-
-      <!-- Projects Preview -->
-      <section class="summary-card projects-card glass-card card-hover-effect">
-        <i class="fas fa-code icon"></i>
-        <h2>Projects</h2>
-        <p>Built my personal portfolio website and shared Python and SQL code snippets on GitHub, showcasing my growing
-          expertise and creativity.</p>
-        <a href="projects.html" class="btn-link">View Projects</a>
-      </section>
-
-      <!-- Skills Snapshot -->
-      <section class="summary-card skills-card glass-card card-hover-effect">
-        <i class="fas fa-lightbulb icon"></i>
-        <h2>Skills</h2>
-        <p>Skilled in HTML, CSS, JavaScript, Python, and MySQL, with a focus on web development, data analysis, and
-          building practical solutions.</p>
-        <a href="skills.html" class="btn-link">Explore Skills</a>
-      </section>
-
-      <!-- Certifications Highlight -->
-      <section class="summary-card certifications-card glass-card card-hover-effect">
-        <i class="fas fa-certificate icon"></i>
-        <h2>Certifications</h2>
-        <p>Currently pursuing the Google Data Analytics Professional Certificate, expanding my analytical and data
-          visualization skills.</p>
-        <a href="skills.html#certified" class="btn-link">See Certifications</a>
-      </section>
-
-      <!-- Contact Card -->
-      <section class="summary-card contact-card glass-card card-hover-effect">
-        <i class="fas fa-envelope icon"></i>
-        <h2>Let's Connect</h2>
-        <p>Open to collaborations, feedback, or just a friendly chat — feel free to get in touch!</p>
-        <a href="contact.html" class="btn-link">Contact Me</a>
-      </section>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nikhil Kumar Shah — Redirecting</title>
+    <link rel="canonical" href="https://www.nikhilkshah.me/" />
+    <meta name="robots" content="noindex, follow" />
+    <meta http-equiv="refresh" content="5; url=https://www.nikhilkshah.me/" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #f9f7f2;
+        color: #141414;
+        font-family: Georgia, "Times New Roman", serif;
+        padding: 24px;
+      }
+      main {
+        width: 100%;
+        max-width: 480px;
+        border: 1px solid #d8d4cc;
+        background: #f2efe9;
+        padding: 40px 32px;
+        text-align: center;
+      }
+      .label {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 11px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: #8b2635;
+        margin: 0 0 14px;
+      }
+      h1 {
+        font-weight: 400;
+        font-size: 28px;
+        line-height: 1.2;
+        margin: 0 0 12px;
+      }
+      p {
+        margin: 0 0 24px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+        font-size: 14px;
+        line-height: 1.6;
+        color: #666666;
+      }
+      .count {
+        color: #8b2635;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-weight: 600;
+      }
+      .btn {
+        display: inline-block;
+        background: #141414;
+        color: #f9f7f2;
+        text-decoration: none;
+        padding: 12px 24px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        border-radius: 2px;
+        transition: background-color 150ms ease;
+      }
+      .btn:hover {
+        background: #8b2635;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="label">Address Updated</p>
+      <h1>Redirecting to nikhilkshah.me</h1>
+      <p>
+        This portfolio has moved. Automatically redirecting in
+        <span id="timer" class="count">5</span> seconds.
+      </p>
+      <a id="go-link" class="btn" href="https://www.nikhilkshah.me/">Go Now →</a>
     </main>
 
-    <!-- Footer with site info and links -->
-    <footer class="site-footer">
-      <div class="footer-content">
-        <H3>© 2025 Nikhil Kumar Shah</H3>
-        <div class="footer-links">
-          <a href="index.html">Home</a>
-          <a href="projects.html">Projects</a>
-          <a href="skills.html">Skills</a>
-          <a href="contact.html">Contact</a>
-        </div>
-        <div class="footer-social">
-          <a href="https://github.com/Nikhil-Kumar-Shah" target="_blank"><i class="fab fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/nikhilkumarshah/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-        </div>
-      </div>
-    </footer>
-  </div>
-  <!-- Main JavaScript file for interactive features -->
-  <script src="script.js"></script>
-</body>
+    <script>
+      (function () {
+        var base = "https://www.nikhilkshah.me";
+        var path = window.location.pathname.replace(/^\/portfolio\/?/, "/");
+        var target = base + (path.startsWith("/") ? path : "/" + path) + window.location.search + window.location.hash;
 
+        var link = document.getElementById("go-link");
+        if (link) link.href = target;
+
+        var timerEl = document.getElementById("timer");
+        var seconds = 5;
+
+        var interval = setInterval(function () {
+          seconds -= 1;
+          if (seconds <= 0) {
+            clearInterval(interval);
+            window.location.replace(target);
+            return;
+          }
+          if (timerEl) timerEl.textContent = String(seconds);
+        }, 1000);
+      })();
+    </script>
+  </body>
 </html>
